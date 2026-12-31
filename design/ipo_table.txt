@@ -1,0 +1,66 @@
+INPUT-PROCESS-OUTPUT (IPO) TABLE
+Group: E-G12
+Case: 17
+Version: E
+Course: Programming Fundamentals
+1. Introduction
+This document presents the Input-Process-Output (IPO) analysis for Case 17, Version E. The task is to calculate a customer's water bill using the amount of water consumed and whether the customer is connected to the sewer system. The program validates the inputs, selects the correct rate, calculates the water charge and any sewer surcharge, and displays the final bill in Uganda shillings (UGX).
+2. Input-Process-Output Table
+INPUT	PROCESS	OUTPUT
+1. Water used (m³), entered as a whole number from 0 to 500.
+2. Sewer connection status: 1 = Yes; 0 = No.	1. Read the water consumption and sewer connection status.
+2. Validate water consumption: it must be a whole number between 0 and 500 inclusive.
+3. Validate sewer status: it must be either 0 or 1.
+4. Select the rate according to water consumed:
+   • 0–10 m³: UGX 2,500 per m³
+   • 11–30 m³: UGX 3,000 per m³
+   • 31–500 m³: UGX 3,500 per m³
+5. Calculate water charge = water used × rate.
+6. If sewer status = 1, calculate surcharge = water charge × 20 ÷ 100.
+7. If sewer status = 0, set surcharge = 0.
+8. Calculate total bill = water charge + surcharge.
+9. If either input is invalid, display a message identifying the invalid input and stop without printing a bill.	1. Water used (m³).
+2. Rate per cubic metre (UGX).
+3. Water charge (UGX).
+4. Sewer surcharge (UGX).
+5. Total bill (UGX).
+6. An error message if an input is invalid.
+3. Billing Rules and Calculations
+The program applies the following billing rules:
+1.Water consumption must be a whole number in the inclusive range 0 to 500 cubic metres.
+2.The sewer connection input must be 1 or 0 only. A value of 1 means the customer is connected; 0 means the customer is not connected.
+3.For water consumption from 0 to 10 m³, the rate is UGX 2,500 per cubic metre.
+4.For water consumption from 11 to 30 m³, the rate is UGX 3,000 per cubic metre.
+5.For water consumption from 31 to 500 m³, the rate is UGX 3,500 per cubic metre.
+6.Water charge is calculated by multiplying the water consumed by the selected rate.
+7.A customer connected to the sewer system pays a surcharge equal to 20% of the water charge. A customer not connected to the sewer system pays no surcharge.
+8.The total bill is the water charge plus the sewer surcharge.
+4. Explanation of the Calculations
+First, the program checks that the water used is a whole number between 0 and 500. It also checks that the sewer response is either 1 or 0. These checks prevent the program from calculating a bill using unacceptable values.
+After validation, the program selects one rate based on the water-consumption range. It then multiplies the number of cubic metres used by that rate to obtain the water charge.
+If the customer is connected to the sewer system (sewer = 1), the program calculates 20% of the water charge as the sewer surcharge. This is done by multiplying the water charge by 20 and dividing the result by 100. If the customer is not connected (sewer = 0), the surcharge is zero. Finally, the program adds the surcharge to the water charge to get the total bill.
+5. Worked Example
+Given:
+Water used = 30 m³
+Sewer connection = 1 (Yes)
+Step 1: Select the rate
+30 m³ falls in the 11–30 m³ range. Therefore, the rate is UGX 3,000 per m³.
+Step 2: Calculate the water charge
+Water charge = Water used × Rate
+= 30 × 3,000
+= UGX 90,000
+Step 3: Calculate the sewer surcharge
+Surcharge = Water charge × 20 ÷ 100
+= 90,000 × 20 ÷ 100
+= UGX 18,000
+Step 4: Calculate the total bill
+Total bill = Water charge + Surcharge
+= 90,000 + 18,000
+= UGX 108,000
+Therefore, the customer's total bill is UGX 108,000.
+6. Invalid Input Handling
+If the water-consumption input is not a whole number or is less than 0 or greater than 500, the program should display a message such as: “Invalid water input. Enter a whole number between 0 and 500.”
+If the sewer input is not 0 or 1, the program should display: “Invalid sewer input. Enter 1 for Yes or 0 for No.”
+When an input is invalid, the program must stop and must not display a water bill. The checks should be completed before rate selection and billing calculations.
+7. Conclusion
+The IPO analysis identifies the information entered by the user, the steps performed by the program, and the results displayed. It provides a clear plan for developing the water billing program for Case 17, Version E.
