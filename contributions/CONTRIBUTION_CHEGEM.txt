@@ -1,0 +1,11 @@
+Name: CHEGEM PATRICIA
+Reg: VU-BIT-2607-2026-EVE
+Role: Problem analyst
+
+What I produced:
+Input-Process-Output table for Case 17 Version E
+Water billing rules and worked example
+Invalid Input handling requirements
+
+My main commits:
+75949b5 Add IPO table for Case 17 Version E 
