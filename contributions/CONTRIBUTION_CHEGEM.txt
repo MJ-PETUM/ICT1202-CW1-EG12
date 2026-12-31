@@ -1,11 +1,52 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
 Name: CHEGEM PATRICIA
-Reg: VU-BIT-2607-2026-EVE
-Role: Problem analyst
+Registration Number: VU-BIT-2607-2026-EVE
+Group: E-G12
+Course: ICT 1202 - Programming Fundamentals
+Coursework: One
+Case: 17
+Version: E
 
-What I produced:
-Input-Process-Output table for Case 17 Version E
-Water billing rules and worked example
-Invalid Input handling requirements
+ROLE
+Problem Analyst
 
-My main commits:
-75949b5 Add IPO table for Case 17 Version E 
+WORK COMPLETED
+1. Analysed the water billing problem.
+2. Prepared the Input-Process-Output (IPO) table.
+3. Identified valid water consumption and sewer inputs.
+4. Explained the three water billing bands.
+5. Explained the 20% sewer surcharge.
+6. Identified how invalid inputs should be handled.
+
+BILLING RULES
+0-10 m3: 2500 UGX per m3
+11-30 m3: 3000 UGX per m3
+31-500 m3: 3500 UGX per m3
+
+WORKED EXAMPLE
+Water used = 20 m3
+Sewer connection = 1
+
+Rate = 3000 UGX
+Water charge = 20 x 3000 = 60000 UGX
+Sewer surcharge = 60000 x 20 / 100 = 12000 UGX
+Total bill = 60000 + 12000 = 72000 UGX
+
+FILES WORKED ON
+design/ipo_table.txt
+contributions/CONTRIBUTION_CHEGEM.txt
+
+GITHUB COMMITS
+75949b5 - Add IPO table for Case 17 Version E
+d69f795 - Add Chegem contribution statement
+
+WHAT I LEARNED
+I learned how to identify inputs, processes and outputs.
+I learned how to select a billing rate using conditions.
+I learned how to calculate a percentage surcharge.
+I learned how input validation prevents invalid bills.
+I also learned how to save and share my work using GitHub.
+
+STATUS
+Submitted for group leader review.
