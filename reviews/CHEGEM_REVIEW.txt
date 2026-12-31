@@ -1,0 +1,39 @@
+GROUP LEADER REVIEW
+
+Group: E-G12
+Case: 17
+Version: E
+
+Student: CHEGEM PATRICIA
+Registration Number: VU-BIT-2607-2026-EVE
+Role: Problem Analyst
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+FILES REVIEWED
+- design/ipo_table.txt
+- contributions/CONTRIBUTION_CHEGEM.txt
+
+REVIEW RESULTS
+- Input identification: Correct
+- Processing steps: Correct
+- Output identification: Correct
+- Water billing bands: Correct
+- Sewer surcharge: Correct
+- Worked calculation: Correct
+- Individual contribution statement: Complete
+
+GITHUB EVIDENCE
+IPO commit: 75949b5
+Initial contribution commit: d69f795
+Updated contribution commit: 9ae1e94
+
+FINAL REVIEW STATUS
+Approved by group leader
+
+COMMENTS
+The student's IPO analysis and individual contribution
+have been reviewed and accepted. The work is consistent
+with the Case 17 Version E billing requirements.
+
+NEXT ACTION
+Proceed to the next member's pseudocode review.
