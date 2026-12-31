@@ -1,0 +1,23 @@
+Name: RWOTOYERO MICHAEL JACKSON
+Registration number: VU-DIT-2607-1559-EVE
+Group: E-G12
+Role: Group leader and documentation
+
+Work completed:
+- Created the group GitHub repository.
+- Invited group members to collaborate.
+- Prepared the initial coursework README.
+
+Files worked on:
+- README.txt
+
+Commit IDs:
+- 55c1781
+
+What I learned:
+1- How to organize a group Git repository.
+2- How to use basic Git commands.
+3- How to create a local commit.
+4-  How to prepare project documentation.
+5- The importance of teamwork, communication
+  and individual contributions.
