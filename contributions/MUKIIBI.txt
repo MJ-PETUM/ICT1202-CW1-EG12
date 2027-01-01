@@ -1,0 +1,16 @@
+Name: Mukiibi Tonny
+Registration: VU-DIT-2607-2712-EV
+Group: E-G12
+
+Role: C calculations and bill output
+
+The assigned work covers selecting the billing rate,
+calculating the water charge and sewer surcharge,
+calculating the total bill, and displaying the results.
+
+Assigned test: Row 2
+Water used: 11 m3
+Sewer: 0
+Expected total: 33,000 UGX
+
+Personal contribution and commit IDs: Pending confirmation.
