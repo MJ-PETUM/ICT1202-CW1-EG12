@@ -1,0 +1,14 @@
+Group Leader Review
+Student: Mukiibi Tonny
+Registration: VU-DIT-2607-2712-EV
+
+The calculation logic selects band 2 for 11 m3.
+The water charge is 33,000 UGX.
+The sewer surcharge is 0 UGX.
+The total is 33,000 UGX.
+
+The calculation matches the assigned row 2 test.
+
+Reviewed by: RWOTOYERO MICHAEL JACKSON
+Date: 01/1/2027
+Personal contribution: Pending confirmation.
