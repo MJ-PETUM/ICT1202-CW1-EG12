@@ -9,8 +9,8 @@ What I produced:
 - Included the billing rate decisions.
 - Included water charge and sewer surcharge calculations.
 
-Files worked on
-
+Files worked on: 
+contribution/CONTRIBUTION_CHEBET.txt
 
 My main commits:
 1c6afdd
