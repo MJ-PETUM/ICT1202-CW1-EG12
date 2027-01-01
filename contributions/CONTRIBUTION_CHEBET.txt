@@ -1,0 +1,20 @@
+Name: CHEBET DIANA
+Reg. number: VU-DIT-2607-2491-EVE
+Group: E-G12
+Role: Flowchart Designer
+
+What I produced:
+- Prepared the original water billing flowchart.
+- Represented water and sewer input validation.
+- Included the billing rate decisions.
+- Included water charge and sewer surcharge calculations.
+
+Files worked on
+
+
+My main commits:
+
+
+What I learned:
+I learned how to use flowchart symbols to represent
+input, decisions, calculations, and output.
