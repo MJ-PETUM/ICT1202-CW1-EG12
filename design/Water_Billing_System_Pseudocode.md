@@ -1,9 +1,9 @@
 # Pseudocode
 
-```text
 START
 
 OUTPUT "Water Billing System"
+OUTPUT "Sun_Rise_Rentals"
 OUTPUT "Group E-G12"
 
 INPUT waterUsed
