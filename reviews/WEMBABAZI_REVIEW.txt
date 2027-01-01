@@ -1,0 +1,35 @@
+GROUP LEADER REVIEW
+
+Group: E-G12
+Case: 17
+Version: E
+
+Student: WEMBABAZI A REAGAN
+Registration: VU-DIT-2607-4592-EVE
+Role: Pseudocode Designer
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+REVIEW RESULTS
+- Input validation: Correct
+- Billing bands: Correct
+- Water charge: Correct
+- Sewer surcharge: Correct
+- Total calculation: Correct
+- Itemised output: Correct
+- Pending individual contribution:
+
+GITHUB EVIDENCE
+Initial pseudocode commit: d8e280b
+Latest pseudocode commit: 
+
+
+FINAL STATUS
+Approved by group leader
+
+COMMENTS
+The pseudocode and individual contribution
+were reviewed and accepted. The pseudocode
+follows the Case 17 Version E billing rules.
+
+NEXT ACTION
+Continue reviewing the remaining members.
