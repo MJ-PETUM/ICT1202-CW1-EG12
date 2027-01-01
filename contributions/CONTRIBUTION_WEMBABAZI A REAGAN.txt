@@ -1,0 +1,31 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: WEMBABAZI A REAGAN
+Registration Number: VU-DIT-2607-4592-EVE
+Group: E-G12
+Course: ICT 1202 - Programming Fundamentals
+Case: 17
+Version: E
+
+ROLE
+Pseudocode Designer
+
+WORK CONTRIBUTED
+ Prepared the water billing pseudocode.
+ Included water and sewer input validation.
+ Defined the three billing rate conditions.
+ Included water charge and sewer surcharge calculations.
+ Added the itemised bill output.
+
+FILES WORKED ON
+ Water Billing System
+
+WHAT I LEARNED
+I learned how to use IF, ELSE IF and ELSE
+to represent billing decisions in pseudocode.
+I also learned how to validate inputs and
+calculate a percentage surcharge.
+
+STATUS
+Submitted for group leader review
+Submitted for group leader review.
