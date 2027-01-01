@@ -23,6 +23,11 @@ Row 2: 11 m3, sewer 0, total 33,000 UGX
 Row 3: 30 m3, sewer 1, total 108,000 UGX
 Row 4: 31 m3, sewer 0, total 108,500 UGX
 
+Row 0: Water = 0, Sewer = 0
+Rate = 2,500 UGX
+Water charge = 0 UGX
+Sewer surcharge = 0 UGX
+Total bill = 0 UGX
 PENDING
 Verify results using the official Group C program.
 Complete any other assigned test rows.
