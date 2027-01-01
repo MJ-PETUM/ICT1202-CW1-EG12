@@ -1,0 +1,23 @@
+GROUP LEADER REVIEW
+
+Group: E-G12
+Case: 17
+Version: E
+Student: NYANZE LYDIA
+Role: Coder
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+REVIEW RESULTS
+Billing bands: Correct
+Water charge: Correct
+Sewer surcharge: Correct
+Total calculation: Correct
+Header: Improved
+
+STATUS
+Billing logic reviewed and accepted.
+Final source compilation and test evidence
+must be confirmed.
+
+Individual contribution: Pending confirmation
+Personal test: Pending confirmation
