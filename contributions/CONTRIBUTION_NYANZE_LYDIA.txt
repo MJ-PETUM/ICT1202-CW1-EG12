@@ -1,0 +1,25 @@
+INDIVIDUAL CONTRIBUTION 
+
+Student: NYANZE LYDIA
+Registration Number: VU-DIT-26073730-EVE
+Group: E-G12
+Course: ICT1202
+Case: 17
+Version: E
+
+ROLE
+Coder
+
+MY CONTRIBUTION
+1. Prepared the water billing C program.
+2. Implemented the three water billing bands.
+3. Implemented the 20% sewer surcharge.
+4. Added water and sewer input validation.
+5. Calculated and displayed the total bill.
+
+FILES WORKED ON
+src/cw1_eg12.c
+
+WHAT I LEARNED
+I learned how to use conditional statements,
+calculate charges, and validate input in C.
