@@ -1,0 +1,31 @@
+GROUP LEADER REVIEW
+
+Group: E-G12
+Case: 17
+Version: E
+
+Student: CHEBET DIANA
+Registration: VU-DIT-2607-2491-EVE
+Role: Flowchart Designer
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+WORK REVIEWED
+design/flowchart.pdf
+
+REVIEW RESULTS
+- Input validation: Correct
+- Billing rates: Correct
+- Water charge: Correct
+- Sewer surcharge: Correct
+- Total bill: Correct
+- Flowchart structure: Correct
+
+FLOWCHART STATUS
+Approved by group leader
+
+INDIVIDUAL CONTRIBUTION
+Pending student statement.
+
+NEXT ACTION
+Student to submit her individual contribution
+statement when available.
