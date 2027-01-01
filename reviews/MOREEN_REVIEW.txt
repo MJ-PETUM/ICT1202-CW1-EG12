@@ -1,0 +1,16 @@
+GROUP LEADER REVIEW
+
+Student: AIMOMUGISHA MOREEN
+Group: E-G12
+Case: 17
+Version: E
+
+REVIEW RESULTS
+Rows 1–4 calculations: Correct
+Official C execution evidence: Pending
+Individual contribution: Pending confirmation
+
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+STATUS
+Calculations accepted. Final verification pending.
