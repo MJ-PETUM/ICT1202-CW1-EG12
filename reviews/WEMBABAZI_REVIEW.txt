@@ -10,34 +10,29 @@ Role: Pseudocode Designer
 Reviewer: RWOTOYERO MICHAEL JACKSON
 
 WORK REVIEWED
-Water Billing System.md
+- design/Water_Billing_System_Pseudocode.md
+- Individual contribution statement
 
 REVIEW RESULTS
 - Input validation: Correct
-- Water billing bands: Correct
+- Billing bands: Correct
 - Water charge: Correct
 - Sewer surcharge: Correct
-- Total bill: Correct
+- Total calculation: Correct
 - Itemised output: Correct
+- Individual contribution: Verified
 
 GITHUB EVIDENCE
-Initial pseudocode commit: d8e280b
-Latest pseudocode commit: b11658f
+Latest pseudocode commit: 1a73dad
+Contribution commit: [Enter actual ID]
 
-PSEUDOCODE STATUS
+FINAL REVIEW STATUS
 Approved by group leader
 
-INDIVIDUAL CONTRIBUTION
-Pending student contribution statement.
+PERSONAL TEST
+Row 2 - Pending execution evidence
 
 COMMENTS
-The pseudocode has been checked against
-the Case 17 Version E IPO.
-
-NEXT ACTION
-Reagan must submit his individual contribution
-statement for final verification.
-
-OVERALL STATUS
-Pseudocode approved.
-Individual contribution pending.
+The corrected pseudocode and individual
+contribution statement were reviewed
+and accepted by the group leader.
