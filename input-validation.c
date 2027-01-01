@@ -7,7 +7,7 @@ int main()
     int waterCharge, surcharge, total;
 
     printf("Water Billing System\n");
-    printf("Sunrise_Rentals")
+    printf("Sunrise_Rentals");
     printf("Group E-G12\n");
 
     printf("Enter water used: ");
