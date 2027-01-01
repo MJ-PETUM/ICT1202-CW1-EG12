@@ -2,3 +2,4 @@ Water must be a whole number,0 to 500.Reason:rejects invalid readings.
 Sewer input must be 1 or 0 .Reason:1=connected,0=not.
 IF,ELSE IF and ELSE for the three bands.Reason:only one band condition runs.
 Add 20% surcharge only if sewer  is 1 . Reason:only  sewer users pay it .
+Also reject negative numbers.
