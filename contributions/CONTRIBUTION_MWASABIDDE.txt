@@ -1,0 +1,32 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: MWASABIDDE CHARLES
+Registration Number: VU-DIT-2607-4952-EVE
+Group: E-G12
+Course: ICT 1202 - Programming Fundamentals
+Coursework: One
+Case: 17
+Version: E
+
+ROLE
+Tester and Design Decisions Log
+
+WORK COMPLETED
+1. Prepared my individual contribution statement.
+
+PENDING
+1. Testing rows 5-9.
+2. Design decisions log.
+
+FILES WORKED ON
+contributions/CONTRIBUTION_MWASABIDDE.txt
+
+GITHUB COMMITS
+
+
+WHAT I LEARNED
+1. Water consumption has three billing bands, each with its own rate.
+2. The 20% sewer surcharge is added to the water charge.
+3. Water used must be a whole number from 0 to 500, and sewer must be 1 or 0.
+4. Pseudocode uses IF, ELSE IF and ELSE to plan a program.
+5. GitHub Desktop is used to fetch and pull the group's latest files.
