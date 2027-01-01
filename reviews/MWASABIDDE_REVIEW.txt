@@ -1,0 +1,40 @@
+GROUP LEADER REVIEW
+
+Group: E-G12
+Case: 17
+Version: E
+
+Student: MWASABIDDE CHARLES
+Registration: VU-DIT-2607-4952-EVE
+Role: Testing and Design Decisions
+Reviewer: RWOTOYERO MICHAEL JACKSON
+
+WORK REVIEWED
+- design/design_decisions.txt
+- contributions/CONTRIBUTION_MWASABIDDE.txt
+
+REVIEW RESULTS
+- Water validation decision: Correct
+- Sewer validation decision: Correct
+- Conditional rate selection: Correct
+- Sewer surcharge decision: Correct
+
+GITHUB EVIDENCE
+Design decisions commit: f2230d8
+Contribution update commit: 6dd0d98
+
+DESIGN DECISIONS STATUS
+Reviewed - Core decisions correct
+
+TESTING STATUS
+Pending verification of rows 5-9
+and actual compiler results.
+
+NEXT ACTION
+Charles should submit the testing results
+and update his contribution statement
+with the work he completed.
+
+OVERALL STATUS
+Partially approved.
+Final testing approval pending.
