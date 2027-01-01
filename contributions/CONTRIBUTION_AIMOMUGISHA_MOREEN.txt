@@ -1,0 +1,32 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Student: AIMOMUGISHA MOREEN
+Registration Number: VU-DIT-2607-4381-EVE
+Group: E-G12
+Course: ICT1202
+Case: 17
+Version: E
+
+ROLE
+Testing and verification
+
+MY CONTRIBUTION
+1. I prepared calculations for water billing test rows 1–4.
+2. I checked the water billing rates for 10, 11, 30, and 31 m3.
+3. I calculated the 20% sewer surcharge where applicable.
+4. I compared the calculated water charges and total bills
+   with the expected billing results.
+
+TEST RESULTS
+Row 1: 10 m3, sewer 1, total 30,000 UGX
+Row 2: 11 m3, sewer 0, total 33,000 UGX
+Row 3: 30 m3, sewer 1, total 108,000 UGX
+Row 4: 31 m3, sewer 0, total 108,500 UGX
+
+PENDING
+Verify results using the official Group C program.
+Complete any other assigned test rows.
+
+WHAT I LEARNED
+I learned how billing bands affect water charges and how
+the sewer surcharge affects the total bill.
