@@ -1,97 +1,158 @@
+/* ICT1202 Coursework One
+   Group: E-G12
+   Case 17, Version E
+   Water Billing System
+*/
+
 #include <stdio.h>
+#include <stdlib.h>
+#include <ctype.h>
+#include <errno.h>
+#include <string.h>
 
-int main()
+/* Water billing constants */
+#define MIN_WATER       0
+#define MAX_WATER       500
+#define BAND1_LIMIT     10
+#define BAND2_LIMIT     30
+#define BAND1_RATE      2500
+#define BAND2_RATE      3000
+#define BAND3_RATE      3500
+#define SEWER_PERCENT   20
+#define SEWER_NO        0
+#define SEWER_YES       1
+
+/* Read and validate a whole number */
+int readWholeNumber(int *value, int minimum, int maximum)
 {
-    float waterInput, sewerInput, averageCost;
-    int waterUsed, sewer, rate, band;
-    int waterCharge, surcharge, total;
+    char input[128];
+    char *end;
+    long number;
 
-    printf("Water Billing System\n");
-    printf("Sunrise_Rentals");
-    printf("Group E-G12\n");
+    if (fgets(input, sizeof(input), stdin) == NULL)
+        return 0;
 
-    printf("Enter water used: ");
-    if (scanf("%f", &waterInput) != 1 || waterInput != (int)waterInput)
+    /* Reject an incomplete input line */
+    if (strchr(input, '\n') == NULL && !feof(stdin))
     {
-        printf("Invalid water input\n");
+        int ch;
+        while ((ch = getchar()) != '\n' && ch != EOF)
+        {
+        }
         return 0;
     }
-    if (waterInput < 0 || waterInput > 500)
-    {
-        printf("Water used must be between 0 and 500\n");
-        return 0;
-    }
-    waterUsed = (int)waterInput;
 
-    printf("Sewer connection (1 = yes, 0 = no): ");
-    if (scanf("%f", &sewerInput) != 1 || sewerInput != (int)sewerInput)
-    {
-        printf("Invalid sewer input\n");
-        return 0;
-    }
-    if (sewerInput != 0 && sewerInput != 1)
-    {
-        printf("Sewer answer must be 1 or 0\n");
-        return 0;
-    }
-    sewer = (int)sewerInput;
+    errno = 0;
+    number = strtol(input, &end, 10);
 
-    if (waterUsed <= 10)
+    if (end == input || errno == ERANGE)
+        return 0;
+
+    /* Allow whitespace after the number */
+    while (isspace((unsigned char)*end))
+        end++;
+
+    if (*end != '\0')
+        return 0;
+
+    if (number < minimum || number > maximum)
+        return 0;
+
+    *value = (int)number;
+    return 1;
+}
+
+int main(void)
+{
+    int waterUsed, sewer;
+    int rate, band;
+    long waterCharge, surcharge, total;
+    double averageCost;
+
+    printf("WATER BILLING SYSTEM\n");
+    printf("Sunrise Rentals\n");
+    printf("Group E-G12\n\n");
+
+    /* Input and validate water consumption */
+    printf("Water used (0 to 500 m3): ");
+
+    if (!readWholeNumber(&waterUsed, MIN_WATER, MAX_WATER))
     {
-        rate = 2500;
+        printf("Rejected: Water used must be a whole "
+               "number from 0 to 500.\n");
+        return 1;
+    }
+
+    /* Input and validate sewer connection */
+    printf("Connected to sewer (1 = yes, 0 = no): ");
+
+    if (!readWholeNumber(&sewer, SEWER_NO, SEWER_YES))
+    {
+        printf("Rejected: Sewer answer must be 1 or 0.\n");
+        return 1;
+    }
+
+    /* Select billing band */
+    if (waterUsed <= BAND1_LIMIT)
+    {
+        rate = BAND1_RATE;
         band = 1;
     }
-    else if (waterUsed <= 30)
+    else if (waterUsed <= BAND2_LIMIT)
     {
-        rate = 3000;
+        rate = BAND2_RATE;
         band = 2;
     }
     else
     {
-        rate = 3500;
+        rate = BAND3_RATE;
         band = 3;
     }
 
-    waterCharge = waterUsed * rate;
+    /* Calculate water charge */
+    waterCharge = (long)waterUsed * rate;
 
-    if (sewer == 1)
-    {
-        surcharge = waterCharge * 20 / 100;
-    }
+    /* Calculate sewer surcharge */
+    if (sewer == SEWER_YES)
+        surcharge = waterCharge * SEWER_PERCENT / 100;
     else
-    {
         surcharge = 0;
-    }
 
+    /* Calculate total bill */
     total = waterCharge + surcharge;
 
-    printf("Water used: %d m3\n", waterUsed);
-    printf("Band: %d\n", band);
-    printf("Rate per m3: %d UGX\n", rate);
-    printf("Water charge: %d UGX\n", waterCharge);
-    printf("Sewer surcharge: %d UGX\n", surcharge);
-    printf("Total bill: %d UGX\n", total);
+    /* Display itemised water bill */
+    printf("\n========== WATER BILL ==========\n");
+    printf("Water used          : %d m3\n", waterUsed);
+    printf("Band applied        : %d\n", band);
+    printf("Rate per cubic metre: %d UGX\n", rate);
+    printf("Water charge        : %ld UGX\n", waterCharge);
+    printf("Sewer surcharge     : %ld UGX\n", surcharge);
+    printf("--------------------------------\n");
+    printf("TOTAL BILL          : %ld UGX\n", total);
 
+    /* Extension 1: Average cost per cubic metre */
     if (waterUsed > 0)
     {
-        averageCost = (float)total / waterUsed;
-        printf("Average cost per m3: %.2f UGX\n", averageCost);
+        averageCost = (double)total / waterUsed;
+        printf("Average cost per m3 : %.2f UGX\n",
+               averageCost);
     }
     else
     {
-        printf("No water used\n");
+        /* Extension 2: No-water message */
+        printf("Note: No water used this period.\n");
     }
 
+    /* Extension 3: High-water warning */
     if (band == 3)
     {
-        printf("High water use\n");
+        printf("Warning: High water use. "
+               "Please check for leaks.\n");
     }
 
     return 0;
 }
-
-
-
         
 
 
