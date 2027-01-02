@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main()
+int main(void)
 {
     float waterInput, sewerInput, averageCost;
     int waterUsed, sewer, rate, band;
